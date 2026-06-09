@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS AI Reviews</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #07111f;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding: 60px 8%;
+      background: radial-gradient(circle at top right, #0ea5e9, transparent 30%),
+                  linear-gradient(135deg, #07111f, #0f172a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 950px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 10px 20px;
+      background: rgba(14, 165, 233, 0.15);
+      border: 1px solid #38bdf8;
+      color: #7dd3fc;
+      border-radius: 30px;
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: 58px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #cbd5e1;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      background: #38bdf8;
+      color: #07111f;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #94a3b8;
+      font-size: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 30px;
+      border-radius: 18px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+
+    .card p, .card li {
+      color: #cbd5e1;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    .process {
+      background: #0f172a;
+    }
+
+    .mission {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .mission p {
+      color: #cbd5e1;
+      font-size: 19px;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      padding: 40px 8%;
+      background: #020617;
+      text-align: center;
+      color: #94a3b8;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 40px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="badge">🚀 SaaS & AI Tool Reviews</div>
+      <h1>Discover the Best <span>AI & SaaS Tools</span> with Confidence</h1>
+      <p>
+        We research, test, compare, and review software so creators, marketers,
+        startups, and businesses can make smarter decisions faster.
+      </p>
+      <a href="https://saasaireviews.com" class="btn">Explore Reviews</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>What We Do</h2>
+      <p>Honest software insights to help you choose better tools.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>In-Depth Reviews</h3>
+        <p>Detailed software reviews covering features, pricing, usability, pros, cons, and real-world use cases.</p>
+      </div>
+
+      <div class="card">
+        <h3>Honest Comparisons</h3>
+        <p>Side-by-side comparisons that help you quickly understand which tool fits your needs best.</p>
+      </div>
+
+      <div class="card">
+        <h3>Buying Guides</h3>
+        <p>Expert recommendations based on goals, budget, features, and user experience level.</p>
+      </div>
+
+      <div class="card">
+        <h3>Tutorials & Guides</h3>
+        <p>Helpful educational content that shows how tools work and how to get more value from them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="section-title">
+      <h2>Our Review Process</h2>
+      <p>Transparent, practical, and user-focused.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card"><h3>✅ Product Research</h3><p>We study each tool’s purpose, market position, and core features.</p></div>
+      <div class="card"><h3>✅ Feature Evaluation</h3><p>We review important features and how useful they are in real workflows.</p></div>
+      <div class="card"><h3>✅ Pricing Analysis</h3><p>We check free plans, paid plans, value, and upgrade limitations.</p></div>
+      <div class="card"><h3>✅ Pros & Cons</h3><p>We highlight strengths, weaknesses, and who should use or avoid each tool.</p></div>
+      <div class="card"><h3>✅ Competitor Comparison</h3><p>We compare alternatives so readers can make faster decisions.</p></div>
+      <div class="card"><h3>✅ Final Verdict</h3><p>Every review ends with a clear recommendation and practical conclusion.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Who We Help</h2>
+      <p>Built for people who want better software decisions.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Content Creators</h3>
+        <p>Find tools for writing, design, video, editing, and workflow automation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Marketers</h3>
+        <p>Discover software for SEO, social media, email marketing, analytics, and growth.</p>
+      </div>
+
+      <div class="card">
+        <h3>Startups</h3>
+        <p>Choose tools that save time, reduce costs, and improve productivity.</p>
+      </div>
+
+      <div class="card">
+        <h3>Businesses</h3>
+        <p>Make smarter purchasing decisions through clear and unbiased research.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="mission">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to make software discovery easier, faster, and more transparent.
+        SaaS AI Reviews helps users compare AI tools, SaaS platforms, and software products with confidence.
+      </p>
+      <a href="https://saasaireviews.com/our-reviews/" class="btn">Read Our Reviews</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>🌐 Website: <a href="https://saasaireviews.com">SaaSAIReviews.com</a></p>
+    <p>© 2026 SaaS AI Reviews. Research. Compare. Choose Smarter.</p>
+  </footer>
+
+</body>
+</html>
